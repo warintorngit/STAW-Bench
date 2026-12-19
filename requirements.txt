@@ -1,0 +1,9 @@
+numpy
+pandas
+opencv-python-headless
+Pillow
+pythainlp
+requests
+pytesseract
+easyocr
+sentence-transformers
